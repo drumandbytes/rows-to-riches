@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.5](https://github.com/drumandbytes/rows-to-riches/compare/v0.8.4...v0.8.5) (2026-12-29)
+
+
+### Bug Fixes
+
+* **seo:** add Article schema to the how-to-play page ([88de042](https://github.com/drumandbytes/rows-to-riches/commit/88de042225b7cbaa27896d2e7e751a53491e76b8))
+
 ## [0.8.4](https://github.com/drumandbytes/rows-to-riches/compare/v0.8.3...v0.8.4) (2026-11-28)
 
 
